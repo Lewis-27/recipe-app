@@ -1,0 +1,4 @@
+.accordion-header-white {
+  --bs-accordion-active-bg: white !important; 
+  --bs-accordion-active-color: black !important; 
+}
